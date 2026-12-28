@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash Rawat — MERN Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Akash Rawat — MERN Full-Stack Developer, B.Tech Computer Science graduate (2026), ex-Infoseek Pvt Ltd Intern skilled in React, Redux, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and Gemini API." />
+
+  <!-- Google Fonts matching reference design -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Initializing Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-brand">AKASH RAWAT<span class="logo-dot"></span></div>
+      <div class="loader-sub">INITIALIZING PORTFOLIO</div>
+      <div class="loader-bar-track">
+        <div class="loader-bar-fill" id="loader-bar"></div>
+      </div>
+      <div class="loader-meta"><span id="loader-percent">0</span>%</div>
+    </div>
+  </div>
+
+  <!-- Fixed Full-Viewport Animated Background Layer -->
+  <div class="bg-stage" aria-hidden="true">
+    <img src="assets/hero-bg.jpg" alt="" class="bg-image" id="bg-image" />
+    <canvas id="ambient-canvas"></canvas>
+    <div class="canvas-ambient-overlay"></div>
+    <div class="canvas-radial-glow"></div>
+  </div>
+
+  <!-- Scroll Progress Counter Pill (matches bottom-right reference badge) -->
+  <div class="frame-counter" id="scroll-counter" aria-hidden="true">
+    <span>SCROLL</span>
+    <span class="fc-dot">&middot;</span>
+    <strong id="scroll-pct">000</strong>
+    <span class="fc-muted">/ 100</span>
+  </div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="site-header">
+    <a href="#hero" class="brand-logo" aria-label="Akash Rawat Home">
+      AKASH RAWAT<span class="logo-dot"></span>
+    </a>
+
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a href="#about" class="nav-link active">About</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#contact" class="btn-hire">
+        <span>Hire Me</span>
+        <span class="btn-arrow-circle">&#8599;</span>
+      </a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#education" class="mobile-nav-link">Education</a>
+    <a href="#experience" class="mobile-nav-link">Experience</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-top-eyebrow reveal">HI, I AM</div>
+
+        <!-- Giant Split Display Name framing the centered MERN developer visual -->
+        <h1 class="hero-split-title reveal" aria-label="Akash Rawat">
+          <span class="split-left">AKASH</span>
+          <span class="split-spacer" aria-hidden="true"></span>
+          <span class="split-right">RAWAT</span>
+        </h1>
+
+        <!-- 6 Dark Glass Badge Strip -->
+        <div class="hero-badge-strip reveal">
+          <span class="hero-pill"><i class="dot dot-amber"></i>B.Tech CSE (2021&ndash;2026)</span>
+          <span class="hero-pill"><i class="dot dot-purple"></i>MVIET Kaushambi, UP</span>
+          <span class="hero-pill"><i class="dot dot-blue"></i>Infoseek Intern (5 Mo.)</span>
+          <span class="hero-pill"><i class="dot dot-emerald"></i>MERN Full-Stack Dev</span>
+          <span class="hero-pill"><i class="dot dot-orange"></i>Gemini API &amp; REST APIs</span>
+          <span class="hero-pill"><i class="dot dot-cyan"></i>Sultanpur, UP</span>
+        </div>
+
+        <!-- Hero Bottom 2-Column Grid -->
+        <div class="hero-bottom-grid">
+          <div class="hero-left-col reveal">
+            <div class="hero-role-tag">
+              <span class="pulse-dot"></span>
+              <span>B.TECH CSE (2026) &bull; MERN FULL-STACK DEVELOPER &bull; REACT &bull; NODE.JS &bull; MONGODB</span>
+            </div>
+            <h2 class="hero-headline">
+              Building Scalable<br />
+              Full-Stack Web Apps,<br />
+              REST APIs &amp; Clean UIs
+            </h2>
+            <div class="hero-cta-group">
+              <a href="#contact" class="btn-primary">
+                <span>Let&rsquo;s Connect</span>
+                <span class="btn-circle">&#8599;</span>
+              </a>
+              <a href="#projects" class="btn-ghost">
+                <span>Explore Work</span>
+                <span class="btn-arrow-muted">&#8600;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-right-col reveal">
+            <div class="hero-status-card glass-card">
+              <div class="status-card-top">
+                <div class="avatar-stack" aria-hidden="true">
+                  <span class="av av-blue">M</span>
+                  <span class="av av-amber">E</span>
+                  <span class="av av-emerald">R</span>
+                  <span class="av av-pink">N</span>
+                  <span class="av-count">+6</span>
+                </div>
+                <span class="verified-badge">&#10003; Open to Work</span>
+              </div>
+
+              <div class="stars-row" aria-label="Full Stack Proficiency">
+                &#9733;&#9733;&#9733;&#9733;&#9733;
+              </div>
+
+              <p class="status-summary">
+                B.Tech CSE (2021&ndash;26) &bull; Infoseek Pvt Ltd Intern (5 Months) &bull; Sultanpur, Uttar Pradesh
+              </p>
+
+              <div class="handle-list">
+                <a href="https://github.com/AKASHRAWATr" target="_blank" rel="noopener noreferrer" class="handle-row">
+                  <span class="h-icon" aria-hidden="true">&#128187;</span>
+                  <span class="h-text">@AKASHRAWATr</span>
+                  <span class="h-ext">&#8599;</span>
+                </a>
+                <a href="mailto:akashrawatr697@gmail.com" class="handle-row">
+                  <span class="h-icon" aria-hidden="true">&#9993;</span>
+                  <span class="h-text">akashrawatr697@gmail.com</span>
+                  <span class="h-ext">&#8599;</span>
+                </a>
+                <a href="https://resume-seven-sage-99.vercel.app/" target="_blank" rel="noopener noreferrer" class="handle-row">
+                  <span class="h-icon" aria-hidden="true">&#127760;</span>
+                  <span class="h-text">resume-seven-sage-99.vercel.app</span>
+                  <span class="h-ext">&#8599;</span>
+                </a>
+              </div>
+
+              <div class="status-actions">
+                <a href="#contact" class="btn-amber-soft">Get In Touch</a>
+                <a href="https://wa.me/919651894084" target="_blank" rel="noopener noreferrer" class="btn-wa-dark">WhatsApp Me &#8599;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom-center Scroll Indicator -->
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to explore">
+          <div class="mouse-icon">
+            <span class="mouse-wheel"></span>
+          </div>
+          <span class="scroll-label">SCROLL TO EXPLORE</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE SECTION ================= -->
+    <section class="marquee-section" aria-label="Core Expertise Ribbon">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>MERN FULL-STACK DEVELOPER</span><i class="m-star">&#10022;</i>
+          <span>REACT &amp; REDUX</span><i class="m-star">&#10022;</i>
+          <span>NODE.JS &amp; EXPRESS.JS</span><i class="m-star">&#10022;</i>
+          <span>MONGODB &amp; POSTGRESQL</span><i class="m-star">&#10022;</i>
+          <span>NEXT.JS &amp; TAILWIND CSS</span><i class="m-star">&#10022;</i>
+          <span>INFOSEEK INTERN (5 MO.)</span><i class="m-star">&#10022;</i>
+          <span>GEMINI API INTEGRATION</span><i class="m-star">&#10022;</i>
+          <span>RESTFUL API ARCHITECTURE</span><i class="m-star">&#10022;</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>MERN FULL-STACK DEVELOPER</span><i class="m-star">&#10022;</i>
+          <span>REACT &amp; REDUX</span><i class="m-star">&#10022;</i>
+          <span>NODE.JS &amp; EXPRESS.JS</span><i class="m-star">&#10022;</i>
+          <span>MONGODB &amp; POSTGRESQL</span><i class="m-star">&#10022;</i>
+          <span>NEXT.JS &amp; TAILWIND CSS</span><i class="m-star">&#10022;</i>
+          <span>INFOSEEK INTERN (5 MO.)</span><i class="m-star">&#10022;</i>
+          <span>GEMINI API INTEGRATION</span><i class="m-star">&#10022;</i>
+          <span>RESTFUL API ARCHITECTURE</span><i class="m-star">&#10022;</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-label-col reveal">
+            <span class="section-eyebrow"><i class="dot dot-orange"></i>ABOUT ME</span>
+            <div class="accent-line"></div>
+          </div>
+
+          <div class="about-content-col reveal">
+            <p class="about-lead">
+              I am a motivated <strong>Computer Science Engineering</strong> undergraduate with a solid foundation in programming, algorithms, and full-stack development at <strong>Madhu Vachaspati Institute of Engineering &amp; Technology</strong>. Backed by <strong>5 months of hands-on experience</strong> as a MERN Full-Stack Developer Intern at <strong>Infoseek Pvt Ltd</strong>, I seek opportunities to apply technical skills and grow through real-world challenges.
+            </p>
+            <p class="about-sub">
+              With a consistent academic journey &mdash; completing my <strong>12th Standard (CBSE) in 2021</strong> at Gopal Public School and <strong>10th Standard (CBSE) in 2019</strong> at Tiny Tots Public School, Sultanpur &mdash; I specialize in turning ideas into responsive, scalable products across <strong>React, Redux, Next.js, Node.js, Express.js, MongoDB</strong>, and <strong>PostgreSQL</strong>.
+            </p>
+            <div class="about-ctas">
+              <a href="#education" class="btn-primary">
+                <span>Academic Education</span>
+                <span class="btn-circle">&#8600;</span>
+              </a>
+              <a href="#contact" class="btn-ghost">
+                <span>Connect With Me</span>
+                <span class="btn-arrow-muted">&#8599;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECH STACK LOGOS RIBBON ================= -->
+    <section class="logos-section" aria-label="Technology Stack">
+      <div class="container logos-row">
+        <span class="logo-chip">REACT &amp; REDUX</span>
+        <span class="logo-chip">NODE.JS</span>
+        <span class="logo-chip">EXPRESS.JS</span>
+        <span class="logo-chip">MONGODB</span>
+        <span class="logo-chip">POSTGRESQL</span>
+        <span class="logo-chip">NEXT.JS</span>
+        <span class="logo-chip">TAILWIND CSS</span>
+        <span class="logo-chip">PYTHON &amp; JS</span>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow center"><i class="dot dot-orange"></i>ACADEMIC BACKGROUND</span>
+          <h2 class="section-title">EDUCATION &amp; ACADEMIC QUALIFICATIONS</h2>
+        </div>
+
+        <!-- 5-Column Education Metrics Ribbon -->
+        <div class="edu-metrics-ribbon reveal">
+          <div class="metric-card glass-card">
+            <span class="metric-val">2026</span>
+            <span class="metric-label">B.Tech Graduation</span>
+          </div>
+          <div class="metric-card glass-card">
+            <span class="metric-val">CSE</span>
+            <span class="metric-label">Computer Science</span>
+          </div>
+          <div class="metric-card glass-card">
+            <span class="metric-val">5 Mo.</span>
+            <span class="metric-label">Infoseek Intern</span>
+          </div>
+          <div class="metric-card glass-card">
+            <span class="metric-val">2021</span>
+            <span class="metric-label">12th CBSE Board</span>
+          </div>
+          <div class="metric-card glass-card">
+            <span class="metric-val">2019</span>
+            <span class="metric-label">10th CBSE Board</span>
+          </div>
+        </div>
+
+        <!-- 2-Column Education Layout Grid -->
+        <div class="education-layout-grid">
+          <article class="edu-featured-card glass-card featured-orange reveal">
+            <div class="edu-top-badges">
+              <span class="pill-emerald">&#9679; Graduation 2026</span>
+              <span class="pill-orange-soft">B.Tech &bull; Computer Science</span>
+              <span class="pill-neutral">2021 &ndash; 2026</span>
+            </div>
+            <h3 class="edu-degree">Bachelor of Technology (B.Tech)</h3>
+            <div class="edu-institute">Madhu Vachaspati Institute of Engineering and Technology</div>
+            <div class="edu-location">Kaushambi (Prayagraj), Uttar Pradesh</div>
+            <p class="edu-desc">
+              Pursuing Computer Science &amp; Engineering with a focus on full-stack web architecture, algorithms, operating systems, and database management systems. Actively building production-style MERN applications, RESTful APIs, and AI-powered web tools.
+            </p>
+            <div class="edu-coursework-label">Core Coursework &amp; Focus</div>
+            <div class="chip-grid">
+              <span class="course-chip">MERN Full-Stack Development</span>
+              <span class="course-chip">Operating Systems</span>
+              <span class="course-chip">DBMS</span>
+              <span class="course-chip">Algorithms &amp; Programming</span>
+              <span class="course-chip">RESTful API Design</span>
+              <span class="course-chip">NoSQL &amp; SQL Databases</span>
+              <span class="course-chip">Modern Web Technologies</span>
+            </div>
+          </article>
+
+          <div class="edu-school-stack">
+            <article class="school-card glass-card reveal">
+              <div class="school-header">
+                <span class="pill-neutral">2020 &ndash; 2021</span>
+                <span class="pill-blue-soft">CBSE Board</span>
+              </div>
+              <h3 class="school-title">12th Standard (Intermediate)</h3>
+              <div class="school-name">Gopal Public School</div>
+              <div class="edu-location">Sultanpur, Uttar Pradesh</div>
+              <p class="school-desc">
+                Completed Senior Secondary education under the CBSE Board, building strong analytical, mathematical, and problem-solving foundations.
+              </p>
+            </article>
+
+            <article class="school-card glass-card reveal">
+              <div class="school-header">
+                <span class="pill-neutral">2018 &ndash; 2019</span>
+                <span class="pill-purple-soft">CBSE Board</span>
+              </div>
+              <h3 class="school-title">10th Standard (High School)</h3>
+              <div class="school-name">Tiny Tots Public School</div>
+              <div class="edu-location">Sultanpur, Uttar Pradesh</div>
+              <p class="school-desc">
+                Completed High School under the CBSE Board with a strong academic foundation in science, mathematics, and computing fundamentals.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & CERTIFICATIONS SECTION ================= -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow center"><i class="dot dot-orange"></i>EXPERIENCE &amp; CREDENTIALS</span>
+          <h2 class="section-title">MY JOURNEY &amp; CERTIFICATIONS</h2>
+        </div>
+
+        <div class="experience-grid">
+          <article class="exp-card glass-card featured-orange reveal">
+            <div class="exp-card-head">
+              <span class="pill-emerald">&#9679; 5 Months Experience</span>
+              <span class="exp-org">Infoseek Pvt Ltd</span>
+            </div>
+            <h3 class="exp-role">MERN Full-Stack Developer (Intern)</h3>
+            <p class="exp-desc">
+              Worked for 5 months as a MERN Full-Stack Developer Intern, contributing to full-stack web applications using MongoDB, Express.js, React.js, and Node.js. Built responsive interfaces, RESTful API endpoints, CRUD workflows, and database integrations.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill">MongoDB</span>
+              <span class="tag-pill">Express.js</span>
+              <span class="tag-pill">React.js</span>
+              <span class="tag-pill">Node.js</span>
+              <span class="tag-pill">REST APIs</span>
+            </div>
+          </article>
+
+          <article class="exp-card glass-card reveal">
+            <div class="exp-card-head">
+              <span class="pill-blue-soft">Verified Certificate</span>
+              <span class="exp-org">LetsUpgrade</span>
+            </div>
+            <h3 class="exp-role">HTML &amp; CSS Certification</h3>
+            <p class="exp-desc">
+              Completed structured training and certification in semantic HTML5 markup, modern CSS3 styling, Flexbox, Grid, and responsive multi-device layout engineering.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill mono-tag">ID: LUEHTMLNOV124101</span>
+              <span class="tag-pill">HTML5 &amp; CSS3</span>
+              <span class="tag-pill">Responsive UI</span>
+            </div>
+          </article>
+
+          <article class="exp-card glass-card reveal">
+            <div class="exp-card-head">
+              <span class="pill-amber-soft">Verified Certificate</span>
+              <span class="exp-org">LetsUpgrade</span>
+            </div>
+            <h3 class="exp-role">JavaScript Certification</h3>
+            <p class="exp-desc">
+              Earned certification covering core JavaScript fundamentals, DOM manipulation, ES6+ features, event-driven programming, and interactive frontend logic.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill mono-tag">ID: LUEJSNOV124576</span>
+              <span class="tag-pill">JavaScript</span>
+              <span class="tag-pill">ES6+</span>
+            </div>
+          </article>
+
+          <article class="exp-card glass-card featured-purple reveal">
+            <div class="exp-card-head">
+              <span class="pill-purple-soft">Coursework &amp; Core Track</span>
+              <span class="exp-org">Full-Stack Focus</span>
+            </div>
+            <h3 class="exp-role">MERN Full-Stack Developer Track</h3>
+            <p class="exp-desc">
+              Hands-on academic and self-directed mastery across full-stack JavaScript ecosystems &mdash; React with Redux, Next.js, Tailwind CSS, Bootstrap, SQL (PostgreSQL), NoSQL (MongoDB), Operating Systems, and DBMS.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill">Next.js</span>
+              <span class="tag-pill">Redux</span>
+              <span class="tag-pill">PostgreSQL</span>
+              <span class="tag-pill">OS &amp; DBMS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow center"><i class="dot dot-orange"></i>SELECTED WORK</span>
+          <h2 class="section-title">FULL-STACK APPS, APIS &amp; MODERN UIS</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <div class="project-col reveal">
+            <article class="project-card">
+              <div class="project-visual pv-data">
+                <div class="pv-topbar">
+                  <span class="pv-dots"><i></i><i></i><i></i></span>
+                  <span class="pv-url">data-management-app / dashboard</span>
+                  <span class="pv-year">2026</span>
+                </div>
+                <div class="pv-dashboard-body">
+                  <div class="pv-stats">
+                    <div class="pv-stat"><strong>CRUD</strong><span>REST API</span></div>
+                    <div class="pv-stat"><strong>Mongo</strong><span>NoSQL DB</span></div>
+                    <div class="pv-stat active"><strong>200 OK</strong><span>Live Sync</span></div>
+                  </div>
+                  <div class="pv-bars">
+                    <span style="height: 46%"></span>
+                    <span style="height: 72%"></span>
+                    <span style="height: 58%"></span>
+                    <span style="height: 88%" class="bar-hot"></span>
+                    <span style="height: 64%"></span>
+                    <span style="height: 92%" class="bar-hot"></span>
+                  </div>
+                  <div class="pv-table-rows">
+                    <div><i class="dot dot-emerald"></i><span>POST /api/records</span><code>201</code></div>
+                    <div><i class="dot dot-orange"></i><span>GET /api/records</span><code>200</code></div>
+                  </div>
+                </div>
+                <span class="pv-index">01</span>
+              </div>
+
+              <div class="project-info">
+                <div class="project-meta-line">
+                  <span class="pill-orange-soft">Full-Stack CRUD</span>
+                  <span class="project-year-txt">2026</span>
+                </div>
+                <h3 class="project-title">Data Management App</h3>
+                <p class="project-desc">
+                  Built a full-stack data management application using React, Tailwind CSS, Node.js, Express.js, and MongoDB. Engineered responsive UI workflows, CRUD operations, and secure RESTful APIs backed by scalable MongoDB storage.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">React</span>
+                  <span class="tag-pill">Tailwind CSS</span>
+                  <span class="tag-pill">Node.js</span>
+                  <span class="tag-pill">Express.js</span>
+                  <span class="tag-pill">MongoDB</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/AKASHRAWATr/Data-Maintaining-App" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub Repository &#8599;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 02 (Staggered) -->
+          <div class="project-col project-stagger reveal">
+            <article class="project-card">
+              <div class="project-visual pv-ai">
+                <div class="pv-topbar">
+                  <span class="pv-dots"><i></i><i></i><i></i></span>
+                  <span class="pv-url">virtual-assistant / gemini-api</span>
+                  <span class="pv-year">2026</span>
+                </div>
+                <div class="pv-chat-body">
+                  <div class="chat-bubble user">Summarize Express middleware flow &rarr;</div>
+                  <div class="chat-bubble bot">
+                    <span class="bot-tag">&#10022; Gemini API &bull; Mongoose Saved</span>
+                    <div class="chat-lines">
+                      <span></span><span class="short"></span>
+                    </div>
+                  </div>
+                  <div class="chat-input-bar">
+                    <span>Ask anything...</span>
+                    <span class="send-chip">&#8593;</span>
+                  </div>
+                </div>
+                <span class="pv-index">02</span>
+              </div>
+
+              <div class="project-info">
+                <div class="project-meta-line">
+                  <span class="pill-purple-soft">AI &amp; MERN</span>
+                  <span class="project-year-txt">2026</span>
+                </div>
+                <h3 class="project-title">Virtual Assistant App</h3>
+                <p class="project-desc">
+                  Created an interactive virtual assistant web app using React and Tailwind CSS with a Node.js/Express.js backend integrating the Gemini API to process queries and generate responses. Used MongoDB (Mongoose) to store user inputs, responses, and interaction history.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">React</span>
+                  <span class="tag-pill">Gemini API</span>
+                  <span class="tag-pill">Node.js</span>
+                  <span class="tag-pill">Express.js</span>
+                  <span class="tag-pill">Mongoose</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/AKASHRAWATr/Viirtual-Assistant-" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub Repository &#8599;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 03 + Italic Editorial Quote -->
+          <div class="project-col reveal">
+            <article class="project-card">
+              <div class="project-visual pv-shop">
+                <div class="pv-topbar">
+                  <span class="pv-dots"><i></i><i></i><i></i></span>
+                  <span class="pv-url">shoes-store / checkout</span>
+                  <span class="pv-year">2026</span>
+                </div>
+                <div class="pv-shop-body">
+                  <div class="shop-card-mock">
+                    <div class="shoe-glow-orb"></div>
+                    <div class="shop-badge">IN STOCK &bull; SECURE PAY</div>
+                    <div class="shop-lines">
+                      <strong>Runner Pro X</strong>
+                      <span>Auth &bull; Cart &bull; Checkout</span>
+                    </div>
+                  </div>
+                  <div class="shop-side">
+                    <div class="shop-pill-row"><i class="dot dot-emerald"></i>User Auth</div>
+                    <div class="shop-pill-row"><i class="dot dot-orange"></i>Shopping Cart</div>
+                    <div class="shop-pill-row"><i class="dot dot-blue"></i>Product Admin</div>
+                  </div>
+                </div>
+                <span class="pv-index">03</span>
+              </div>
+
+              <div class="project-info">
+                <div class="project-meta-line">
+                  <span class="pill-emerald">&#9679; E-Commerce</span>
+                  <span class="project-year-txt">2026</span>
+                </div>
+                <h3 class="project-title">Shoes Shopping App</h3>
+                <p class="project-desc">
+                  Built a full-stack online shoe shopping application featuring shopping cart, checkout, and secure payment features. Developed user authentication, product management functionality, and a responsive, user-friendly interface.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">Node.js</span>
+                  <span class="tag-pill">EJS</span>
+                  <span class="tag-pill">MongoDB</span>
+                  <span class="tag-pill">Authentication</span>
+                  <span class="tag-pill">VS Code</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://frontend-eta-six-65.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-link-btn primary-mini">Live Demo &#8599;</a>
+                  <a href="https://github.com/AKASHRAWATr/Frontend" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub Code &#8599;</a>
+                </div>
+              </div>
+            </article>
+
+            <blockquote class="editorial-quote reveal">
+              &ldquo;Clean code, secure RESTful APIs, and responsive user interfaces &mdash; turning real-world ideas into dependable full-stack products.&rdquo;
+            </blockquote>
+          </div>
+
+          <!-- Project 04 (Staggered) -->
+          <div class="project-col project-stagger reveal">
+            <article class="project-card">
+              <div class="project-visual pv-recipe">
+                <div class="pv-topbar">
+                  <span class="pv-dots"><i></i><i></i><i></i></span>
+                  <span class="pv-url">recipe-app / explore</span>
+                  <span class="pv-year">2026</span>
+                </div>
+                <div class="pv-recipe-body">
+                  <div class="recipe-search">&#128269; Search recipes, ingredients...</div>
+                  <div class="recipe-cards">
+                    <div class="rc-tile"><span class="rc-glow warm"></span><strong>Masala Pasta</strong><small>20 min &bull; Veg</small></div>
+                    <div class="rc-tile"><span class="rc-glow green"></span><strong>Paneer Bowl</strong><small>25 min &bull; High-Protein</small></div>
+                    <div class="rc-tile"><span class="rc-glow amber"></span><strong>Berry Shake</strong><small>5 min &bull; Quick</small></div>
+                  </div>
+                </div>
+                <span class="pv-index">04</span>
+              </div>
+
+              <div class="project-info">
+                <div class="project-meta-line">
+                  <span class="pill-blue-soft">Web Application</span>
+                  <span class="project-year-txt">2026</span>
+                </div>
+                <h3 class="project-title">Recipe App</h3>
+                <p class="project-desc">
+                  Developed a full-featured Recipe App using React.js, Node.js, EJS, and MongoDB with instant search functionality, detailed recipe views, reusable components, optimized application performance, and a clean responsive design.
+                </p>
+                <div class="tag-row">
+                  <span class="tag-pill">React.js</span>
+                  <span class="tag-pill">Node.js</span>
+                  <span class="tag-pill">EJS</span>
+                  <span class="tag-pill">MongoDB</span>
+                  <span class="tag-pill">Responsive UI</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/AKASHRAWATr/Recipe-app" target="_blank" rel="noopener noreferrer" class="proj-link-btn">GitHub Repository &#8599;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Compact More Projects Strip -->
+        <div class="more-projects-bar glass-card reveal">
+          <div class="mp-label">
+            <i class="dot dot-orange"></i>
+            <span>Additional Projects on GitHub</span>
+          </div>
+          <div class="mp-links">
+            <a href="https://github.com/AKASHRAWATr" target="_blank" rel="noopener noreferrer" class="mp-pill">MERN Blogging &#8599;</a>
+            <a href="https://github.com/AKASHRAWATr" target="_blank" rel="noopener noreferrer" class="mp-pill">Gym Application &#8599;</a>
+            <a href="https://github.com/AKASHRAWATr" target="_blank" rel="noopener noreferrer" class="mp-pill">To-Do List (React) &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="section services-section" id="skills">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow center"><i class="dot dot-orange"></i>TECHNICAL ARSENAL</span>
+          <h2 class="section-title">CORE SKILLS, MERN &amp; TECH STACK</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass-card reveal">
+            <span class="service-num">01</span>
+            <h3 class="service-title">Programming Languages</h3>
+            <ul class="service-list">
+              <li><i class="s-star">&#10022;</i>JavaScript (ES6+ &amp; Modern Web)</li>
+              <li><i class="s-star">&#10022;</i>Python Programming</li>
+              <li><i class="s-star">&#10022;</i>C Language Foundations</li>
+              <li><i class="s-star">&#10022;</i>Algorithms &amp; Problem Solving</li>
+              <li><i class="s-star">&#10022;</i>Clean, Reusable Modular Code</li>
+            </ul>
+          </article>
+
+          <article class="service-card glass-card reveal">
+            <span class="service-num">02</span>
+            <h3 class="service-title">Frontend Engineering</h3>
+            <ul class="service-list">
+              <li><i class="s-star">&#10022;</i>HTML5 &amp; CSS3 (Flexbox &amp; Grid)</li>
+              <li><i class="s-star">&#10022;</i>React.js &amp; Redux State Management</li>
+              <li><i class="s-star">&#10022;</i>Next.js Framework</li>
+              <li><i class="s-star">&#10022;</i>Tailwind CSS &amp; Bootstrap</li>
+              <li><i class="s-star">&#10022;</i>EJS Templating &amp; Responsive UI</li>
+            </ul>
+          </article>
+
+          <article class="service-card glass-card reveal">
+            <span class="service-num">03</span>
+            <h3 class="service-title">Backend &amp; APIs</h3>
+            <ul class="service-list">
+              <li><i class="s-star">&#10022;</i>Node.js &amp; Express.js Servers</li>
+              <li><i class="s-star">&#10022;</i>Secure RESTful API Architecture</li>
+              <li><i class="s-star">&#10022;</i>CRUD Operations &amp; Validation</li>
+              <li><i class="s-star">&#10022;</i>Authentication &amp; Checkout Flows</li>
+              <li><i class="s-star">&#10022;</i>Gemini API Query Integration</li>
+            </ul>
+          </article>
+
+          <article class="service-card glass-card featured-purple reveal">
+            <span class="service-num purple-num">04</span>
+            <h3 class="service-title">Databases &amp; Core CS</h3>
+            <ul class="service-list">
+              <li><i class="s-star purple-star">&#10022;</i>MongoDB &amp; Mongoose (NoSQL)</li>
+              <li><i class="s-star purple-star">&#10022;</i>SQL &amp; PostgreSQL Databases</li>
+              <li><i class="s-star purple-star">&#10022;</i>Operating Systems Fundamentals</li>
+              <li><i class="s-star purple-star">&#10022;</i>Database Management (DBMS)</li>
+              <li><i class="s-star purple-star">&#10022;</i>Git, GitHub, VS Code &amp; Vercel</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow center"><i class="dot dot-orange"></i>LET&rsquo;S BUILD TOGETHER</span>
+          <h2 class="section-title">GET IN TOUCH WITH AKASH RAWAT</h2>
+        </div>
+
+        <div class="contact-layout-grid">
+          <!-- Left Info Cards -->
+          <div class="contact-info-col">
+            <div class="info-card glass-card reveal">
+              <div class="info-meta">
+                <span class="info-label">Direct Email</span>
+                <span class="info-value" id="email-text">akashrawatr697@gmail.com</span>
+              </div>
+              <button type="button" class="copy-btn" id="copy-email-btn">Copy</button>
+            </div>
+
+            <div class="info-card glass-card reveal">
+              <div class="info-meta">
+                <span class="info-label">Phone / WhatsApp</span>
+                <span class="info-value">+91 9651894084</span>
+              </div>
+              <a href="https://wa.me/919651894084" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">WhatsApp &#8599;</a>
+            </div>
+
+            <div class="info-card glass-card reveal">
+              <div class="info-meta">
+                <span class="info-label">Location &amp; Status</span>
+                <span class="info-value">Sultanpur, Uttar Pradesh</span>
+              </div>
+              <span class="pill-emerald">&#9679; Open to Roles</span>
+            </div>
+
+            <div class="info-card glass-card reveal">
+              <div class="info-meta">
+                <span class="info-label">Resume &amp; Live Portfolio</span>
+                <span class="info-value">resume-seven-sage-99.vercel.app</span>
+              </div>
+              <a href="https://resume-seven-sage-99.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-mini-glass">Visit &#8599;</a>
+            </div>
+
+            <div class="socials-card glass-card reveal">
+              <h3 class="socials-heading">All Profiles &amp; Quick Links</h3>
+              <div class="socials-grid">
+                <a href="https://github.com/AKASHRAWATr" target="_blank" rel="noopener noreferrer" class="social-tile highlight-orange">
+                  <span>GitHub</span><small>@AKASHRAWATr &#8599;</small>
+                </a>
+                <a href="https://resume-seven-sage-99.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-tile">
+                  <span>Portfolio</span><small>Vercel Live &#8599;</small>
+                </a>
+                <a href="mailto:akashrawatr697@gmail.com" class="social-tile">
+                  <span>Email</span><small>Send Mail &#8599;</small>
+                </a>
+                <a href="tel:+919651894084" class="social-tile">
+                  <span>Call</span><small>+91 9651894084 &#8599;</small>
+                </a>
+                <a href="https://frontend-eta-six-65.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-tile">
+                  <span>E-Commerce Demo</span><small>Shoes App &#8599;</small>
+                </a>
+                <a href="#contact" class="social-tile" title="Update LinkedIn URL in index.html">
+                  <span>LinkedIn</span><small>Add Profile URL</small>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Contact Form Card -->
+          <div class="contact-form-card glass-card reveal">
+            <h3 class="form-title">SEND ME A MESSAGE</h3>
+            <p class="form-sub">
+              Have a MERN full-stack opportunity, internship opening, web project, or just want to connect? Drop a message below!
+            </p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe / Recruiter Name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@company.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="topic">Topic / Opportunity</label>
+                <select id="topic" name="topic" required>
+                  <option value="" disabled selected>Select an option...</option>
+                  <option value="MERN Full-Stack Developer (Full-Time / Intern)">MERN Full-Stack Developer (Full-Time / Intern)</option>
+                  <option value="Frontend / React.js Developer Role">Frontend / React.js Developer Role</option>
+                  <option value="Backend / Node.js & REST API Project">Backend / Node.js &amp; REST API Project</option>
+                  <option value="Freelance Web Development">Freelance Web Development</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about the role, project timeline, or questions..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-submit" id="submit-btn">
+                <span>Send Message</span>
+                <span class="btn-circle">&#8599;</span>
+              </button>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo footer-logo">AKASH RAWAT<span class="logo-dot"></span></a>
+        <p class="footer-copy">&copy; 2026 Akash Rawat. All rights reserved. Crafted with MERN stack engineering &amp; modern motion.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/AKASHRAWATr" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://resume-seven-sage-99.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+        <a href="mailto:akashrawatr697@gmail.com">Email</a>
+        <a href="https://wa.me/919651894084" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+
+      <a href="#hero" class="back-to-top">Back to Top &#8593;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
